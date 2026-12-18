@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="插画准备中">
+  <rect width="800" height="600" fill="#FFF9F0"/>
+  <circle cx="640" cy="120" r="54" fill="#F3D99B" opacity="0.85"/>
+  <path d="M0 470 Q160 410 320 470 T800 450 V600 H0 Z" fill="#DCEAF5"/>
+  <path d="M0 520 Q200 470 400 520 T800 500 V600 H0 Z" fill="#829A78" opacity="0.35"/>
+  <g transform="translate(400 285)">
+    <path d="M0 -95 L24 -28 L95 -28 L38 14 L60 82 L0 40 L-60 82 L-38 14 L-95 -28 L-24 -28 Z" fill="#F3D99B" stroke="#8D735D" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="0" cy="-6" r="9" fill="#8D735D"/>
+    <path d="M-12 26 Q0 38 12 26" fill="none" stroke="#8D735D" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <text x="400" y="455" text-anchor="middle" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="26" fill="#8D735D">插画正在赶来的路上</text>
+  <text x="400" y="495" text-anchor="middle" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" fill="#8D735D" opacity="0.75">于佳宜的成长日记</text>
+</svg>

@@ -1,0 +1,21 @@
+{
+  "name": "joye-u3s2",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "佳宜时光 · Joye's Golden Times — 大三下学期（交钥匙篇）35 篇原创青少年校园成长故事",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/generate-sitemap.mjs && vite build",
+    "preview": "vite preview",
+    "images": "node scripts/process-images.mjs",
+    "validate": "node scripts/validate-stories.mjs",
+    "sitemap": "node scripts/generate-sitemap.mjs",
+    "screenshots": "node scripts/capture-screenshots.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.55.0",
+    "sharp": "^0.34.3",
+    "vite": "^7.1.0"
+  }
+}
